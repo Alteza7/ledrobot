@@ -1,4 +1,4 @@
-kernel            : 7.0.0-43-generic
+kernel            : 7.0.0-44-generic
 allowed CPUs      : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]  (script+hogs on CPU 0, this tool on CPU 15)
 RR time slice     : 100 ms
 RT throttle       : 950000 us per 1000000 us
